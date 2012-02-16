@@ -1,1 +1,0 @@
-The Interoperability Framework has been conceived during the IMPACT project. IMPACT was a project funded by the European Commission. It aims to significantly improve access to historical text and to take away the barriers that stand in the way of the mass digitisation of the European cultural heritage. To find out more about IMPACT, please visit: http://www.impact-project.eu/
