@@ -1,1 +1,1 @@
-Welcome to the interoperability-framework wiki!
+Welcome to the Interoperability Framework wiki!
