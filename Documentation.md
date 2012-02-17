@@ -1,1 +1,7 @@
-tbc
+Components:
+
+* The [toolwrapper](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/README), a Java based application for creating a web service wrapper project for command line tools
+* The [web service client](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/web/wsdl-client/README), a web application that can be used to test the operations of a SOAP web service
+* The [generic soap client](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/web/generic-soap-client/README), a Java library that can execute operations of an arbitrary SOAP web service
+* The [results repository service](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/taverna/t2-webdav/README), a custom SOAP web service that stores files into a WebDAV repository
+* The [taverna2 client](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/taverna/T2-Client/README) can be used to remotely execute workflows on Taverna 2 Server
