@@ -1,4 +1,4 @@
-Welcome to the Interoperability Framework wiki!
+Welcome to the IMPACT Interoperability Framework wiki!
 
 The wiki currently has these pages:
 
