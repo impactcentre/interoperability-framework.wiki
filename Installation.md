@@ -9,7 +9,7 @@ You can get a copy of the current sources by running:
 
 Or download a zipped tarball of the latest stable version [v0.3](https://github.com/impactcentre/interoperability-framework/zipball/v0.3)
 
-Then, simply run
+Then, simply run:
 
     mvn clean install
 
