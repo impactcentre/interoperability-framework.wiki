@@ -11,7 +11,7 @@ Or download a zipped tarball of the latest stable version [v0.3](https://github.
 
 Then, simply run:
 
-    mvn clean install
+'mvn clean install'
 
 
 
