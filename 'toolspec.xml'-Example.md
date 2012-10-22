@@ -16,16 +16,16 @@ The use of the _toolspec.xml_ is hereafter demonstrated by example of the [copy]
 
 In this section, background information on the given command line tool is provided. The following elements are available:
 * **&lt;id&gt;**<br/> 
-Concise identifier for the command line tool
+Concise identifier for the command line tool.
 * **&lt;name&gt;**<br/>
-Name of the command line tool
+Name of the command line tool.
 * **&lt;homepage&gt;**<br/> 
-URL of the tool/project homepage
+URL of the tool/project homepage.
 * **&lt;version&gt;**<br/> 
 Version number of the tool/project<br/>
-_Note that '.' dots are not supported and will be converted to '-' dashes_ 
+_Note that '.' dots are not supported and will be converted to '-' dashes instead._ 
 * **&lt;installation&gt;**<br/> 
-Additional information on the tool, such as system requirements, download locations, installation procedure and further operating system specific details can be listed here
+Additional information on the tool, such as system requirements, download locations, installation procedure and further operating system specific details can be listed here.
 
 Example
 
