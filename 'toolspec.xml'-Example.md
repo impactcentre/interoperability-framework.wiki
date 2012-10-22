@@ -123,17 +123,17 @@ User name of the user with the role 'manager' - can be configured in Tomcat's _t
 Password for the user with the role 'manager' - can be configured in Tomcat's _tomcat-users.xml_.
 * **&lt;path&gt;**<br/>
 URL pattern for the relative path to Tomcat's manager application.<br/>
-_Note that on Tomcat version 7.0 or later the default path to the manager application has been altered to 'manager/text'!_
+_Note that on Tomcat version 7.0 or later the default path to the manager application has been altered to 'manager/text'_
 * **&lt;toolsbasedir&gt;**<br/>
 Here the working directory for the tool can be defined (by default, the CWD is used).
 * **&lt;dataexchange&gt;**<br/>
 This sub-section holds the mapping of local output files to URLs.
 * **&lt;accessdir&gt;**<br/>
 Absolute path to the local directory which is used to hold output files from web service operations.<br/>
-_Note that the user which is running Tomcat needs to have write permission for this directory!_
+_Note that the user which is running Tomcat needs to have write permission for this directory_
 * **&lt;accessurl&gt;**<br/>
 Absolute URL under which the contents of the _accessdir_ are mapped for remote access.<br/>
-_Note that this URL should be accessible from the web in order to enable processing with other services._
+_Note that this URL should be accessible from the web in order to enable processing with other services_
 
 Example
 
@@ -175,3 +175,5 @@ Example
             </dataexchange>
         </deployment>
     </deployments>
+
+Have a look at the [examples](https://github.com/impactcentre/interoperability-framework/tree/master/toolwrapper/examples) for more tools!
