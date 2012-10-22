@@ -1,6 +1,6 @@
 ## Introduction
 
-This page provides a walkthrough of an example [toolspec.xml](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/default-toolspec.xml), an XML description file for any given command line tool.
+This page provides a walkthrough of an example [toolspec.xml](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/default-toolspec.xml), an XML description file for any given command line tool. The use of the _toolspec.xml_ is demonstrated by example of the [copy](http://en.wikipedia.org/wiki/Copy_%28command%29) command.
 
 The _toolspec.xml_ contains three main sections:
 
@@ -20,14 +20,15 @@ Name of the command line tool in natural language
 * **&lt;homepage&gt;**<br/> 
 URL of the tool/project homepage
 * **&lt;version&gt;**<br/> 
-Version number of the tool/project
+Version number of the tool/project<br/>
+_Note that '.' dots are not supported and will be converted to '-' dashes_ 
 * **&lt;installation&gt;**<br/> 
 Additional information on the tool, such as system requirements, download locations, installation procedure and further operating system specific details can be listed here
 
 ### services
 In this section, a detailed description of the web service(s) and according operations is given. The following elements are available:
 * **&lt;service&gt;**<br/>
-* **&lt;operations&gt;**<br/>
+* **&lt;operation&gt;**<br/>
 * **&lt;description&gt;**<br/> 
 * **&lt;command&gt;**<br/>
 * **&lt;inputs&gt;**<br/> 
