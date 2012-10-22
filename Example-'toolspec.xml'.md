@@ -6,7 +6,7 @@ The _toolspec.xml_ contains three main sections:
 
 1. **id/installation**: background information on the command line tool
 
-2. **services**: detailed description of the web services and related operations
+2. **services**: detailed description of the web service(s) and related operations
 
 3. **deployments**: configuration of local/remote deployment parameters
 
