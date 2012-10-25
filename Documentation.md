@@ -20,7 +20,6 @@ An important incentive for creating such a framework is that the historical mate
 <p align="center"><img src="http://kbdemo.dnsalias.org/impact/pics/evaluation.png"></p>
 
 The following related articles might also be of interest:
-
-* [Dogan, Z.M., C. Neudecker, S. Schlarb and G. Zechmeister: Experimental workflow design and development in digitisation. QQML2010 Conference, 25-28 May 2010, Chania, Crete, Greece.](http://www.worldscientific.com/worldscibooks/10.1142/8144)
-* [Neudecker, C., S. Schlarb, M. Dogan, P. Missier, S. Sufi, A. Williams and K. Wolstencroft: An experimental workflow development platform for historical document digitisation and analysis. Workshop on Historical Document Imaging and Processing (HIP '11) at ICDAR2011, 16-17 September 2011, Beijing, China.](http://dl.acm.org/citation.cfm?doid=2037342.2037370)
 * [Schlarb, S. and C. Neudecker: A Heuristic Measure for Detecting Influence of Lossy JP2 Compression on Optical Character Recognition in the Absence of Ground Truth. Archiving 2012 Conference, 12-15 June 2012, Copenhagen, Denmark.](http://www.imaging.org/IST/store/epub.cfm?abstrid=45302)
+* [Neudecker, C., S. Schlarb, M. Dogan, P. Missier, S. Sufi, A. Williams and K. Wolstencroft: An experimental workflow development platform for historical document digitisation and analysis. Workshop on Historical Document Imaging and Processing (HIP '11) at ICDAR2011, 16-17 September 2011, Beijing, China.](http://dl.acm.org/citation.cfm?doid=2037342.2037370)
+* [Dogan, Z.M., C. Neudecker, S. Schlarb and G. Zechmeister: Experimental workflow design and development in digitisation. QQML2010 Conference, 25-28 May 2010, Chania, Crete, Greece.](http://www.worldscientific.com/worldscibooks/10.1142/8144)
