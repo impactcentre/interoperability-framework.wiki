@@ -7,7 +7,7 @@ The IMPACT Interoperability Framework comprises the following components:
 * The [results repository service](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/taverna/t2-webdav/readme.md), a custom SOAP web service that stores files into a WebDAV repository
 * The [taverna 2 client](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/taverna/T2-Client/readme.md), a web application that can be used to remotely execute workflows on [Taverna 2 Server](http://www.mygrid.org.uk/dev/taverna-server/index.html)
 
-In the first step, command line tools are wrapped as web services with the help of the [toolwrapper](https://github.com/impactcentre/interoperability-framework/tree/master/toolwrapper/readme.md) and according [tool specifications](https://github.com/impactcentre/interoperability-framework/wiki/toolspec.xml). The derived web service can in turn be wrapped again in a workfow module for the [Taverna](http://www.taverna.org.uk/) workflow system, a so called composite workflow.
+In the first step, command line tools are wrapped as web services with the help of the [toolwrapper](https://github.com/impactcentre/interoperability-framework/tree/master/toolwrapper/readme.md) and according [tool specifications](https://github.com/impactcentre/interoperability-framework/wiki/Tool-specifications). The derived web service can in turn be wrapped again in a workfow module for the [Taverna](http://www.taverna.org.uk/) workflow system, a so called composite workflow.
 
 <p align="center"><img src="http://kbdemo.dnsalias.org/impact/pics/wrapper.png"></p>
 
