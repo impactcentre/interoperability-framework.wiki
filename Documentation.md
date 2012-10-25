@@ -15,7 +15,7 @@ Using the workflow modules it is then possible via drag-and-drop operation in th
  
 <p align="center"><img src="http://kbdemo.dnsalias.org/impact/pics/flowA.png"><img src="http://kbdemo.dnsalias.org/impact/pics/flowB.png"></p>
 
-An important incentive for creating such a framework is that the historical material that libraries, archives and other content holders are digitising in large quantities is very diverse in nature. Because there is no optimal combination of tools for every source material and purpose, users have to be enabled to try and evaluate various combinations to find their optimal workflow.
+An important incentive for creating such a framework is that the historical material that libraries, archives and other content holders are digitising in large quantities is very diverse in nature. Because there is no optimal combination of tools for every source material and purpose, users have to be enabled to try out and evaluate various combinations to determine their optimal processing chain.
 
 <p align="center"><img src="http://kbdemo.dnsalias.org/impact/pics/evaluation.png"></p>
 
