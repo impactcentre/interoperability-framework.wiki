@@ -1,6 +1,6 @@
 The technical and research partners in IMPACT have developed more than 20 different [tools](http://www.digitisation.eu/tools/) for various stages in the OCR process. Generally speaking, all of these tools operate on image or text data, either by modifying the data or by extracting information from it. IMPACT has therefore also developed an interoperability framework that allows for a loose coupling of these tools and the exchange of data between them.
 
-The IMPACT Interoperability Framework comprises the following components:  
+The [IMPACT Interoperability Framework]('www.digitisation.eu/tools/interoperability-framework/) comprises the following components:  
 * The [toolwrapper](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/readme.md), a Java application for creating a web service wrapper project for command line tools
 * The [web service client](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/web/wsdl-client/readme.md), a web application that can be used to test the operations of a SOAP web service
 * The [generic soap client](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/web/generic-soap-client/readme.md), a Java library that can execute operations of an arbitrary SOAP web service
