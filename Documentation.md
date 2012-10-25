@@ -21,7 +21,7 @@ An important incentive for creating such a framework is that the historical mate
 
 The [myExperiment](http://www.myexperiment.org/groups/235) environment, which is integrated with Taverna, is used as the main platform for connecting the resources, such as tools and workflows, with the users in cultural heritage institutions throughout Europe. By means of this Web 2.0 platform people can not only share their workflows, but  also their experiences with applying the tools in their particular context and with their material.
 
-In order to quickly try out individual web services as well as comprehensive workflows several clients/interfaces are provided as well.
+In order to quickly try out individual web services as well as comprehensive workflows several clients/interfaces are available:
 * Local client<br/>
 For local development and execution, the [Taverna Workbench](http://www.taverna.org.uk/download/workbench/) can be used. It enables you to graphically create, edit and run workflows on your local computer. Taverna Workbench is open source and available for Windows, Linux and OSX.
 * Web service client<br/>
