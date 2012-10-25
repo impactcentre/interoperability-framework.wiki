@@ -21,6 +21,16 @@ An important incentive for creating such a framework is that the historical mate
 
 The [myExperiment](http://www.myexperiment.org/groups/235) environment, which is integrated with Taverna, is used as the main platform for connecting the resources, such as tools and workflows, with the users in cultural heritage institutions throughout Europe. By means of this Web 2.0 platform people can not only share their workflows, but  also their experiences with applying the tools in their particular context and with their material.
 
+In order to try quickly try out individual tools as well as workflows several clients/interfaces are provided as well.
+* Local client<br/>
+For local development and execution, the [Taverna Workbench](http://www.taverna.org.uk/download/workbench/) can be used. It enables you to graphically create, edit and run workflows on your local computer. Taverna Workbench is open source and available for Windows, Linux and OSX.
+* Web service client<br/>
+For remote execution of individual web services, the [Web service client](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/web/wsdl-client/readme.md) is provided. It analyses the WSDL file of the web service and presents the operations and the respective input fields to the user. Depending on the type of an input, the user is presented either a simple text input field, or a file upload field. The inserted values are sent to the web service and the resulting return message is displayed. If there are any attached files (for example a converted image) in the returned message, those files can be downloaded via generated links.
+* Taverna 2 client<br/>
+For remote execution of workflows, the [T2-client](https://github.com/impactcentre/interoperability-framework/blob/master/interfaces/taverna/T2-Client/readme.md) is provided. The user uploads a workflow description to be executed and the application presents the user with the according input fields for the workflow. In addition to uploading a workflow from a local disk, the user can also login to myExperiment and a workflow belonging to the user or to one of the user's groups can be uploaded.
+* Web-WF-client _(alpha!)_<br/>
+For web-based workflow development and execution, the [Web-wf-design](https://github.com/cneud/web-wf-design) web application can be used. It provides a JavaScript interface to Taverna which enables users to design and execute workflows directly in their browser. Additional documentation is available [here](http://dev.mygrid.org.uk/wiki/display/tavernalite/Documentation).
+
 The following related articles might also be of interest:
 * [Schlarb, S. and C. Neudecker: A Heuristic Measure for Detecting Influence of Lossy JP2 Compression on Optical Character Recognition in the Absence of Ground Truth. Archiving 2012 Conference, 12-15 June 2012, Copenhagen, Denmark.](http://www.imaging.org/IST/store/epub.cfm?abstrid=45302)
 * [Neudecker, C., S. Schlarb, M. Dogan, P. Missier, S. Sufi, A. Williams and K. Wolstencroft: An experimental workflow development platform for historical document digitisation and analysis. Workshop on Historical Document Imaging and Processing (HIP '11) at ICDAR2011, 16-17 September 2011, Beijing, China.](http://dl.acm.org/citation.cfm?doid=2037342.2037370)
