@@ -19,6 +19,8 @@ An important incentive for creating such a framework is that the historical mate
 
 <p align="center"><img src="http://kbdemo.dnsalias.org/impact/pics/evaluation.png"></p>
 
+The [myExperiment](http://www.myexperiment.org/groups/235) environment, which is integrated with Taverna, is used as the main platform for connecting the resources, such as tools and workflows, with the users in cultural heritage institutions throughout Europe. By means of this Web 2.0 platform people can not only share their workflows, but  also their experiences with applying the tools in their particular context and with their material.
+
 The following related articles might also be of interest:
 * [Schlarb, S. and C. Neudecker: A Heuristic Measure for Detecting Influence of Lossy JP2 Compression on Optical Character Recognition in the Absence of Ground Truth. Archiving 2012 Conference, 12-15 June 2012, Copenhagen, Denmark.](http://www.imaging.org/IST/store/epub.cfm?abstrid=45302)
 * [Neudecker, C., S. Schlarb, M. Dogan, P. Missier, S. Sufi, A. Williams and K. Wolstencroft: An experimental workflow development platform for historical document digitisation and analysis. Workshop on Historical Document Imaging and Processing (HIP '11) at ICDAR2011, 16-17 September 2011, Beijing, China.](http://dl.acm.org/citation.cfm?doid=2037342.2037370)
