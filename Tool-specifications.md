@@ -1,6 +1,6 @@
 ## Introduction
 
-This page provides a walkthrough of an example [tool specification](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/default-toolspec.xml), an XML description file for any given command line tool used for integrating command line tools with the [tool wrapper](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/readme.md).
+This page provides a walkthrough of an example [tool specification](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/default-toolspec.xml), an XML description file for any given command line tool used for integrating command line tools with the [tool wrapper](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/readme.md). The schema for the tool specifications can be found [here](https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/src/main/resources/toolspec.xsd).
 
 The _toolspec.xml_ contains three main sections:
 
