@@ -140,7 +140,7 @@ Domain name of the server that the web service shall be deployed to.
 * **&lt;ports&gt;**<br/>
 Port numbers for HTTP/HTTPS transport to the server. Protocol is determined by attribute **@type**.
 * **&lt;manager&gt;**<br/>
-In this section, the configuration for the Tomcat manager application can be specified.
+In this section, the configuration for the Tomcat manager application can be specified.<br/>
 _Note that in Tomcat version 7.0 or later the role name for the manager application has been [altered](http://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html#Configuring_Manager_Application_Access) to 'manager-script'_
   * **&lt;user&gt;**<br/>
   User name of the user with the role 'manager' - can be configured in Tomcat's _tomcat-users.xml_.
