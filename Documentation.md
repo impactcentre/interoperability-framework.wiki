@@ -17,7 +17,7 @@ Using the workflow modules it is then possible via drag-and-drop operation in th
 
 An important incentive for creating such a framework is that the historical material that libraries, archives and other content holders are digitising in large quantities is very diverse in nature. Because there is no optimal combination of tools for every source material and purpose, users have to be enabled to try out and evaluate various combinations to determine their optimal processing chain.
 
-<p align="center"><img src="http://kbdemo.dnsalias.org/impact/pics/evaluation.png"></p>
+<p align="center"><img src="http://kbresearch.dyndns.org/impact/pics/evaluation.png"></p>
 
 The [myExperiment](http://www.myexperiment.org/groups/235) environment, which is integrated with Taverna, is used as the main platform for connecting the resources, such as tools and workflows, with the users in cultural heritage institutions throughout Europe. By means of this Web 2.0 platform people can not only share their workflows, but  also their experiences with applying the tools in their particular context and with their material.
 
